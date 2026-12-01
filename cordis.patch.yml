@@ -1,0 +1,5 @@
+# Bundle patch: thêm hàng plugin vào profile khi cài qua `dsh plugin add`.
+# Bản cài thủ công (junction + sửa cordis.patch.yml của profile) không cần file này.
+- insert:
+    - id: session-manage
+      name: 'dsh-session-manage'
